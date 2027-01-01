@@ -173,5 +173,10 @@ Star the repo if you find it useful!
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-A2P-SMS-Carrier-Registration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-A2P-SMS-Carrier-Registration&type=date&legend=top-left)
 
 **Made for telecom engineers, CPaaS developers, messaging architects, and open-source builders.**  
-
 Let's make A2P SMS and carrier messaging infrastructure more open, compliant, and reliable.
+
+## 💖 Support
+
+Thank you for exploring **Awesome A2P SMS & Carrier Registration**! If you found this curated list helpful, please **star ⭐, fork 🍴, and share 📢** this repository with your team and community.
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**

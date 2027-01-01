@@ -24,7 +24,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -36,11 +36,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global A2P SMS and CPaaS messaging market is estimated at **$75B–$85B+ annually**, driven by enterprise two-factor authentication (2FA), transactional alerts, and regulated 10DLC/TCR carrier compliance. The sector is **moderately fragmented**, with a handful of large-scale Tier-1 aggregators and CPaaS leaders (such as Twilio, Sinch, and Infobip) capturing significant enterprise volume while dozens of regional carriers, specialized compliance platforms, and open-source SMPP gateways serve niche verticals and cost-sensitive self-hosted deployments.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ The global A2P SMS and CPaaS messaging market is estimated at **$75B–$85B+ ann
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Open-source workflow automation connecting webhook opt-in forms, TCR campaign status checks, and multi-carrier SMS fallbacks.
@@ -116,7 +116,7 @@ The global A2P SMS and CPaaS messaging market is estimated at **$75B–$85B+ ann
 - **[python-smpplib](https://github.com/podshumok/python-smpplib)** [![GitHub stars](https://img.shields.io/github/stars/podshumok/python-smpplib?style=social&color=white)](https://github.com/podshumok/python-smpplib/stargazers)  
   Clean, lightweight open-source Python library implementing the SMPP v3.4 protocol for direct carrier transceiver binds and delivery receipt (DLR) handling.
 
-### Additional Strong Open-Source Options
+### 🧩 Additional Strong Open-Source Options
 
 - **[Kannel](https://www.kannel.org)** — Battle-tested, ultra-fast open-source WAP and SMS gateway written in C widely used by telecom operators and aggregators for high-volume SMPP carrier connections.
 - **[Smstools3](http://smstools3.kekekasvi.com)** — Reliable open-source SMS Gateway software for Linux/Unix systems interfacing with GSM/LTE modems for automated queue-based message dispatch.
@@ -128,7 +128,7 @@ The global A2P SMS and CPaaS messaging market is estimated at **$75B–$85B+ ann
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -146,7 +146,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 

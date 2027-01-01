@@ -65,61 +65,61 @@ The global A2P SMS and CPaaS messaging market is estimated at **$75B–$85B+ ann
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Open-source workflow automation connecting webhook opt-in forms, TCR campaign status checks, and multi-carrier SMS fallbacks.
 
-- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub_Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
   Open-source omnichannel customer engagement platform supporting two-way SMS conversations via Twilio, Bandwidth, and custom webhook channels with opt-out workflows.
 
-- **[Novu](https://github.com/novuhq/novu)** [![GitHub stars](https://img.shields.io/github/stars/novuhq/novu?style=social&color=white)](https://github.com/novuhq/novu/stargazers)  
+- **[Novu](https://github.com/novuhq/novu)** [![GitHub_Stars](https://img.shields.io/github/stars/novuhq/novu?style=social&color=white)](https://github.com/novuhq/novu/stargazers)  
   Open-source notification infrastructure unifying SMS providers (Twilio, Plivo, Telnyx, Vonage, Infobip) behind a single API with fallback routing and template governance.
 
-- **[libphonenumber (Google)](https://github.com/google/libphonenumber)** [![GitHub stars](https://img.shields.io/github/stars/google/libphonenumber?style=social&color=white)](https://github.com/google/libphonenumber/stargazers)  
+- **[libphonenumber (Google)](https://github.com/google/libphonenumber)** [![GitHub_Stars](https://img.shields.io/github/stars/google/libphonenumber?style=social&color=white)](https://github.com/google/libphonenumber/stargazers)  
   Essential open-source library for parsing, formatting, validating, and identifying carrier/line-type metadata for international E.164 phone numbers prior to A2P dispatch.
 
-- **[Apprise](https://github.com/caronc/apprise)** [![GitHub stars](https://img.shields.io/github/stars/caronc/apprise?style=social&color=white)](https://github.com/caronc/apprise/stargazers)  
+- **[Apprise](https://github.com/caronc/apprise)** [![GitHub_Stars](https://img.shields.io/github/stars/caronc/apprise?style=social&color=white)](https://github.com/caronc/apprise/stargazers)  
   Universal open-source notification library supporting 90+ SMS and messaging gateways via a unified URL schema for reliable multi-provider delivery.
 
-- **[Mautic](https://github.com/mautic/mautic)** [![GitHub stars](https://img.shields.io/github/stars/mautic/mautic?style=social&color=white)](https://github.com/mautic/mautic/stargazers)  
+- **[Mautic](https://github.com/mautic/mautic)** [![GitHub_Stars](https://img.shields.io/github/stars/mautic/mautic?style=social&color=white)](https://github.com/mautic/mautic/stargazers)  
   Leading open-source marketing automation platform featuring native SMS campaign orchestration, contact consent tracking, and automated STOP/opt-out suppression lists.
 
-- **[Apache Camel SMPP Component](https://github.com/apache/camel)** [![GitHub stars](https://img.shields.io/github/stars/apache/camel?style=social&color=white)](https://github.com/apache/camel/stargazers)  
+- **[Apache Camel SMPP Component](https://github.com/apache/camel)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/camel?style=social&color=white)](https://github.com/apache/camel/stargazers)  
   Enterprise open-source integration component enabling declarative routing, transformation, and throttling between SMPP telecom carriers and enterprise message brokers.
 
-- **[SMS-Gate / Android SMS Gateway](https://github.com/capcom6/android-sms-gateway)** [![GitHub stars](https://img.shields.io/github/stars/capcom6/android-sms-gateway?style=social&color=white)](https://github.com/capcom6/android-sms-gateway/stargazers)  
+- **[SMS-Gate / Android SMS Gateway](https://github.com/capcom6/android-sms-gateway)** [![GitHub_Stars](https://img.shields.io/github/stars/capcom6/android-sms-gateway?style=social&color=white)](https://github.com/capcom6/android-sms-gateway/stargazers)  
   Open-source lightweight REST-to-SMS gateway turning dedicated devices or local SIM modems into self-hosted programmatic messaging endpoints.
 
-- **[FreeSWITCH](https://github.com/signalwire/freeswitch)** [![GitHub stars](https://img.shields.io/github/stars/signalwire/freeswitch?style=social&color=white)](https://github.com/signalwire/freeswitch/stargazers)  
+- **[FreeSWITCH](https://github.com/signalwire/freeswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/signalwire/freeswitch?style=social&color=white)](https://github.com/signalwire/freeswitch/stargazers)  
   Open-source telecom switching engine supporting SIP MESSAGE and SMS-over-IP routing for carrier-grade voice and messaging deployments.
 
-- **[Phonenumbers (Python Port)](https://github.com/daviddrysdale/python-phonenumbers)** [![GitHub stars](https://img.shields.io/github/stars/daviddrysdale/python-phonenumbers?style=social&color=white)](https://github.com/daviddrysdale/python-phonenumbers/stargazers)  
+- **[Phonenumbers (Python Port)](https://github.com/daviddrysdale/python-phonenumbers)** [![GitHub_Stars](https://img.shields.io/github/stars/daviddrysdale/python-phonenumbers?style=social&color=white)](https://github.com/daviddrysdale/python-phonenumbers/stargazers)  
   Open-source Python port of Google's `libphonenumber` enabling pre-send E.164 normalization, country detection, and carrier lookup validation in compliance pipelines.
 
-- **[Jasmin SMS Gateway](https://github.com/jookies/jasmin)** [![GitHub stars](https://img.shields.io/github/stars/jookies/jasmin?style=social&color=white)](https://github.com/jookies/jasmin/stargazers)  
+- **[Jasmin SMS Gateway](https://github.com/jookies/jasmin)** [![GitHub_Stars](https://img.shields.io/github/stars/jookies/jasmin?style=social&color=white)](https://github.com/jookies/jasmin/stargazers)  
   High-performance, enterprise-grade open-source SMS gateway built in Python/Twisted supporting SMPP v3.4 client/server binds, HTTP APIs, AMQP routing, and billing filters.
 
-- **[PlaySMS](https://github.com/playsms/playsms)** [![GitHub stars](https://img.shields.io/github/stars/playsms/playsms?style=social&color=white)](https://github.com/playsms/playsms/stargazers)  
+- **[PlaySMS](https://github.com/playsms/playsms)** [![GitHub_Stars](https://img.shields.io/github/stars/playsms/playsms?style=social&color=white)](https://github.com/playsms/playsms/stargazers)  
   Flexible open-source web-based SMS portal and multi-tenant gateway supporting SMPP, Kannel, Jasmin, and commercial CPaaS plugins for campaign and user management.
 
-- **[Gammu](https://github.com/gammu/gammu)** [![GitHub stars](https://img.shields.io/github/stars/gammu/gammu?style=social&color=white)](https://github.com/gammu/gammu/stargazers)  
+- **[Gammu](https://github.com/gammu/gammu)** [![GitHub_Stars](https://img.shields.io/github/stars/gammu/gammu?style=social&color=white)](https://github.com/gammu/gammu/stargazers)  
   Open-source SMS daemon and library for managing local GSM/LTE modems, contact groups, and automated keyword replies.
 
-- **[smpp.js (node-smpp)](https://github.com/farhadi/node-smpp)** [![GitHub stars](https://img.shields.io/github/stars/farhadi/node-smpp?style=social&color=white)](https://github.com/farhadi/node-smpp/stargazers)  
+- **[smpp.js (node-smpp)](https://github.com/farhadi/node-smpp)** [![GitHub_Stars](https://img.shields.io/github/stars/farhadi/node-smpp?style=social&color=white)](https://github.com/farhadi/node-smpp/stargazers)  
   Pure JavaScript open-source SMPP v3.4/v5.0 protocol implementation for Node.js enabling developers to build custom carrier SMSC clients and servers.
 
-- **[go-smpp](https://github.com/fiorix/go-smpp)** [![GitHub stars](https://img.shields.io/github/stars/fiorix/go-smpp?style=social&color=white)](https://github.com/fiorix/go-smpp/stargazers)  
+- **[go-smpp](https://github.com/fiorix/go-smpp)** [![GitHub_Stars](https://img.shields.io/github/stars/fiorix/go-smpp?style=social&color=white)](https://github.com/fiorix/go-smpp/stargazers)  
   High-concurrency open-source SMPP v3.4 client and server library written in Go with automatic reconnection, rate limiting, and transceiver bind management.
 
-- **[Kalkun](https://github.com/kalkun-sms/Kalkun)** [![GitHub stars](https://img.shields.io/github/stars/kalkun-sms/Kalkun?style=social&color=white)](https://github.com/kalkun-sms/Kalkun/stargazers)  
+- **[Kalkun](https://github.com/kalkun-sms/Kalkun)** [![GitHub_Stars](https://img.shields.io/github/stars/kalkun-sms/Kalkun?style=social&color=white)](https://github.com/kalkun-sms/Kalkun/stargazers)  
   Open-source web-based SMS management system backed by Gammu SMSD for managing local GSM/LTE modems and automated keyword replies.
 
-- **[RestComm SMSC Gateway](https://github.com/RestComm/smscgateway)** [![GitHub stars](https://img.shields.io/github/stars/RestComm/smscgateway?style=social&color=white)](https://github.com/RestComm/smscgateway/stargazers)  
+- **[RestComm SMSC Gateway](https://github.com/RestComm/smscgateway)** [![GitHub_Stars](https://img.shields.io/github/stars/RestComm/smscgateway?style=social&color=white)](https://github.com/RestComm/smscgateway/stargazers)  
   Open-source carrier-grade Short Message Service Center (SMSC) supporting SS7/SIGTRAN, SMPP, SIP, and HTTP interfaces for telecom operators and CPaaS platforms.
 
-- **[jSMPP](https://github.com/uudashr/jsmpp)** [![GitHub stars](https://img.shields.io/github/stars/uudashr/jsmpp?style=social&color=white)](https://github.com/uudashr/jsmpp/stargazers)  
+- **[jSMPP](https://github.com/uudashr/jsmpp)** [![GitHub_Stars](https://img.shields.io/github/stars/uudashr/jsmpp?style=social&color=white)](https://github.com/uudashr/jsmpp/stargazers)  
   Mature, high-throughput open-source Java implementation of the SMPP protocol capable of handling thousands of SMS messages per second for carrier integrations.
 
-- **[python-smpplib](https://github.com/podshumok/python-smpplib)** [![GitHub stars](https://img.shields.io/github/stars/podshumok/python-smpplib?style=social&color=white)](https://github.com/podshumok/python-smpplib/stargazers)  
+- **[python-smpplib](https://github.com/podshumok/python-smpplib)** [![GitHub_Stars](https://img.shields.io/github/stars/podshumok/python-smpplib?style=social&color=white)](https://github.com/podshumok/python-smpplib/stargazers)  
   Clean, lightweight open-source Python library implementing the SMPP v3.4 protocol for direct carrier transceiver binds and delivery receipt (DLR) handling.
 
 ### 🧩 Additional Strong Open-Source Options

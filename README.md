@@ -1,18 +1,12 @@
-# Awesome-A2P-SMS-Carrier-Registration
+# Awesome A2P SMS & Carrier Registration
 
-## Top A2P SMS & Carrier Registration Ecosystem
+## Top A2P 10DLC, TCR Compliance, SMPP Gateways & CPaaS Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on A2P 10DLC Compliance, SMPP Gateways, SMS Routing, Opt-Out Management & Carrier Messaging Infrastructure*  
-
+**Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on A2P 10DLC Brand & Campaign Vetting, The Campaign Registry (TCR), SMPP v3.4/v5.0 Gateways, High-Throughput SMS Routing, Opt-Out Management & Carrier Messaging Infrastructure*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **A2P SMS & Carrier Registration**. These tools handle Application-to-Person (A2P) 10DLC brand and campaign vetting, The Campaign Registry (TCR) compliance, SMPP/HTTP carrier connectivity, high-throughput SMS routing, opt-out/STOP suppression, and delivery receipt tracking across global telecom networks.
+This repository tracks the leading **SaaS CPaaS platforms** and **open-source projects** for **A2P SMS & Carrier Registration**. Whether you are automating Application-to-Person (A2P) 10DLC brand and campaign vetting with The Campaign Registry (TCR), configuring direct SMPP/HTTP carrier connectivity, or building high-throughput SMS routing with automated `STOP`/`HELP` opt-out suppression and delivery receipt (DLR) tracking, this guide covers the essential tools across global telecom networks.
 
 
 

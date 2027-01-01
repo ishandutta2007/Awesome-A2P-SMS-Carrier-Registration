@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global A2P SMS and CPaaS messaging market is estimated at **$75B–$85B+ annually**, driven by enterprise two-factor authentication (2FA), transactional alerts, and regulated 10DLC/TCR carrier compliance. The sector is **moderately fragmented**, with a handful of large-scale Tier-1 aggregators and CPaaS leaders (such as Twilio, Sinch, and Infobip) capturing significant enterprise volume while dozens of regional carriers, specialized compliance platforms, and open-source SMPP gateways serve niche verticals and cost-sensitive self-hosted deployments.
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |

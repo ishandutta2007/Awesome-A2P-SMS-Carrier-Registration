@@ -1,3 +1,5 @@
+![Awesome A2P SMS & Carrier Registration Banner](assets/banner.svg)
+
 # Awesome A2P SMS & Carrier Registration
 
 ## Top A2P 10DLC, TCR Compliance, SMPP Gateways & CPaaS Ecosystem
